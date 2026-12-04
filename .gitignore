@@ -225,3 +225,6 @@ __marimo__/
 
 # macOS files
 .DS_Store
+
+example.txt
+input.txt

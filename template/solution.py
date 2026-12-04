@@ -15,12 +15,12 @@ def read_input(use_example):
 
 
 def part1(data):
-    """Solve Part 1."""
+    # TODO: Solve Part 1.
     pass
 
 
 def part2(data):
-    """Solve Part 2."""
+    # TODO: Solve Part 2.
     pass
 
 
